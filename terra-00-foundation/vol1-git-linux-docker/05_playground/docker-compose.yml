@@ -1,0 +1,34 @@
+services:
+  cld-dev-db01:
+    image: python:3.11-slim
+    container_name: cld-dev-db01
+    working_dir: /app
+    volumes:
+      - ./mini_mesa:/app
+    command: ["python3", "mesa_stack_app.py", "--role", "caldera", "--port", "8082"]
+    ports:
+      - "18082:8082"
+
+  mock-external-sink:
+    image: python:3.11-slim
+    container_name: mock-external-sink
+    working_dir: /app
+    volumes:
+      - ./mini_mesa:/app
+    command: ["python3", "mesa_stack_app.py", "--role", "sink", "--port", "8083"]
+    ports:
+      - "18083:8083"
+
+  msa-dev-eap01:
+    image: python:3.11-slim
+    container_name: msa-dev-eap01
+    working_dir: /app
+    volumes:
+      - ./mini_mesa:/app
+    environment:
+      - CALDERA_DB_URL=http://cld-dev-db01:8082
+    command: ["python3", "mesa_stack_app.py", "--role", "eap", "--port", "8081"]
+    ports:
+      - "18081:8081"
+    depends_on:
+      - cld-dev-db01

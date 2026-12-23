@@ -1,0 +1,7 @@
+{
+  "rule_name": "TerraMart 共通サーバリソース監視",
+  "env": "prd",
+  "cpu_warning_percent": 70,
+  "cpu_critical_percent": 85,
+  "notify_channel": "#monitoring-default"
+}
