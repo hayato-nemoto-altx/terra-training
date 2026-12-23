@@ -1,0 +1,13 @@
+{
+  "tenant": "terramart",
+  "tenant_code": "tmr",
+  "services": [
+    {
+      "system": "cheetah",
+      "sys_code": "cht",
+      "domain": "order_api",
+      "prod_hosts": ["cht-prd-api01", "cht-prd-api02"],
+      "critical_notify": true
+    }
+  ]
+}
