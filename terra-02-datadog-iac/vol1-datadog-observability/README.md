@@ -8,6 +8,8 @@
 
 ## 資料の目次
 
+> 🔰 **基礎用語から確認したい方へ**：先に **[Datadog・ログ構造化・Webhook・ドリフト の超入門ガイド](../docs/01_beginner_primer.md)** と **[逆引き用語辞典](../docs/99_glossary.md)** を読むとスムーズです（経験者の方はスキップ可）。
+
 1. **[はじめに（Vol.1のゴールと8コマの全体ストーリー）](./00_intro/00_README.md)**
 2. **座学編（手を動かす前に Datadog のデータモデルを掴もう）**
    - [2-1. Datadog Agent の構造と Terra 共通タグ（tenant/system/sys_code/env）設計](./01_lecture/01_datadog_agent_and_tags.md)

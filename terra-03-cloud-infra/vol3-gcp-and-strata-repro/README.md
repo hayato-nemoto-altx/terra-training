@@ -14,6 +14,8 @@ GCE Ubuntu・Cloud Storage（GCS）・Cloud SQL MySQL（シングル構成 vs �
 
 ## 資料の目次
 
+> 🔰 **基礎用語から確認したい方へ**：先に **[クラウド（AWS / GCP）・VPC・サーバーレス・DB冗長化 の超入門ガイド](../docs/01_beginner_primer.md)** と **[逆引き用語辞典](../docs/99_glossary.md)** を読むとスムーズです（経験者の方はスキップ可）。
+
 1. **[はじめに（Vol.3のゴールと次世代基盤 Strata アーキテクチャ）](./00_intro/00_README.md)**
 2. **座学編（AWS 経験者が最速で Google Cloud と環境再現設計を掴む3講義）**
    - [2-1. Google Cloud 上の次世代基盤 Strata（dev / stg / prd）全体アーキテクチャ](./01_lecture/01_gcp_strata_architecture.md)

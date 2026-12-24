@@ -21,6 +21,10 @@
 
 ## はじめに読むドキュメント
 
-手を動かす前に、まず **`[docs/00_course_and_trial_guide.md](./docs/00_course_and_trial_guide.md)`** を開き、14日間の無料トライアルを無駄にしない進め方と `DD_SITE`（リージョン）の確認方法を押さえてください。
+手を動かす前に、まず以下のガイドを確認してください。
+
+1. **[00. Datadog 14日間無料トライアルの開始手順とオフライン検証ツールの使い方](./docs/00_course_and_trial_guide.md)**
+2. **[01. 【超入門】そもそも SaaS型監視 Datadog・ログ構造化・Webhook・ドリフトって何？（概念マップ）](./docs/01_beginner_primer.md)** *(※経験者はスキップ可)*
+3. **[99. IT・インフラ・監視 逆引き用語辞典（VS Code内検索対応）](./docs/99_glossary.md)**
 
 準備ができたら、**`[vol1-datadog-observability/README.md](./vol1-datadog-observability/README.md)`** から Vol.1 をスタートしましょう！

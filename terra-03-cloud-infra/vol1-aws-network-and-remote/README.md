@@ -8,6 +8,8 @@
 
 ## 資料の目次
 
+> 🔰 **基礎用語から確認したい方へ**：先に **[クラウド（AWS / GCP）・VPC・サーバーレス・DB冗長化 の超入門ガイド](../docs/01_beginner_primer.md)** と **[逆引き用語辞典](../docs/99_glossary.md)** を読むとスムーズです（経験者の方はスキップ可）。
+
 1. **[はじめに（Vol.1のゴールと構築する AWS アーキテクチャ）](./00_intro/00_README.md)**
 2. **座学編（手を動かす前に AWS ネットワーク境界とイベント駆動設計を掴もう）**
    - [2-1. AWS VPC（Subnet / Route Table / IGW）と Canyon 境界セキュリティ設計](./01_lecture/01_aws_vpc_and_canyon_security.md)

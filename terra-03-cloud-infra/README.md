@@ -20,6 +20,10 @@ AWS や Google Cloud の実アカウント登録・クレジットカード登�
 
 ## はじめに読むドキュメント
 
-手を動かす前に、まず **`[docs/00_course_guide.md](./docs/00_course_guide.md)`** を開き、AWS と GCP にまたがる全体アーキテクチャと無料ローカル検証環境（LocalStack ／ オフラインシミュレータ）の進め方を確認してください。
+手を動かす前に、まず以下のガイドを確認してください。
+
+1. **[00. Course 3 学習ガイド（マルチクラウド構成と無料ローカル検証環境の進め方）](./docs/00_course_guide.md)**
+2. **[01. 【超入門】そもそも クラウド（AWS / GCP）・VPC・サーバーレス・DB冗長化って何？（概念マップ）](./docs/01_beginner_primer.md)** *(※経験者はスキップ可)*
+3. **[99. IT・インフラ・監視 逆引き用語辞典（VS Code内検索対応）](./docs/99_glossary.md)**
 
 準備ができたら、**`[vol1-aws-network-and-remote/README.md](./vol1-aws-network-and-remote/README.md)`** から Vol.1 をスタートしましょう！

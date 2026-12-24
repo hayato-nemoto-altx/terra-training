@@ -14,6 +14,8 @@ Vol.1 では Apache Airflow の確定失敗監視設計と、Snowflake 最小権
 
 ## 資料の目次
 
+> 🔰 **基礎用語から確認したい方へ**：先に **[データ基盤（DWH）・Airflow・Snowflake の超入門ガイド](../docs/01_beginner_primer.md)** と **[逆引き用語辞典](../docs/99_glossary.md)** を読むとスムーズです（経験者の方はスキップ可）。
+
 1. **[はじめに（Vol.2のゴールと DWH カスタムメトリクス連携フロー）](./00_intro/00_README.md)**
 2. **座学編（DWH 監視のコスト爆発・No Data 誤報・リリース事故を防ぐ2講義）**
    - [2-1. Datadog custom_queries による SQL 結果からカスタムメトリクス（gauge / tag）への変換設計](./01_lecture/01_datadog_snowflake_custom_queries.md)

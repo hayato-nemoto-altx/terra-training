@@ -12,6 +12,8 @@
 
 ## 資料の目次
 
+> 🔰 **基礎用語から確認したい方へ**：先に **[Git・Linux・Docker・SQL・Terraform の超入門ガイド](../docs/02_beginner_primer.md)** と **[逆引き用語辞典](../docs/99_glossary.md)** を読むとスムーズです（経験者の方はスキップ可）。
+
 1. **[はじめに（Vol.3のゴールと後続コースへの繋がり）](./00_intro/00_README.md)**
 2. **座学編（手を動かす前に押さえる IaC の3大原則）**
    - [2-1. Infrastructure as Code の思想と Terraform State（.tfstate）の役割](./01_lecture/01_iac_and_terraform_state.md)

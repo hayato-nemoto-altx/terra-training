@@ -12,6 +12,8 @@ Vol.1 で身につけた Git/PR 運用と Linux/Docker の基本動作をベー�
 
 ## 資料の目次
 
+> 🔰 **基礎用語から確認したい方へ**：先に **[Git・Linux・Docker・SQL・Terraform の超入門ガイド](../docs/02_beginner_primer.md)** と **[逆引き用語辞典](../docs/99_glossary.md)** を読むとスムーズです（経験者の方はスキップ可）。
+
 1. **[はじめに（Vol.2のゴールと Terra アラートデータフロー）](./00_intro/00_README.md)**
 2. **座学編（まずはデータ構造と監視の原則を掴もう）**
    - [2-1. Terra エコシステム全体像と Caldera 2層DB（event_db / core_db）の仕組み](./01_lecture/01_terra_ecosystem_and_2tier_db.md)

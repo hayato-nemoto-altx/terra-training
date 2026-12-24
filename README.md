@@ -22,5 +22,5 @@
 
 ## はじめに開く場所
 
-1. まず **`terra-training-hub/README.md`** を開き、Terra エコシステムの全体像・20システムの3文字コード規約・ロール別の受講ルートを確認してください。
-2. 実践ハンズオンは **`terra-00-foundation/README.md`**（Course 0：共通基本動作編）からスタートします。
+1. まず **`terra-training-hub/README.md`** を開き、Terra エコシステムの全体像・20システムの3文字コード規約・ロール別の受講ルート（および未経験者向けの **[IT・インフラ逆引き用語辞典](./terra-training-hub/docs/04_it_infra_glossary.md)**）を確認してください。
+2. 実践ハンズオンは **`terra-00-foundation/README.md`**（Course 0：共通基本動作編）からスタートします（各コースの `docs/` にも「そもそも〇〇って何？」を解説する超入門ガイドとローカル検索用の用語辞典を収録しています）。

@@ -8,6 +8,8 @@
 
 ## 資料の目次
 
+> 🔰 **基礎用語から確認したい方へ**：先に **[ポート番号・Zabbix・Ansible・Shodan の超入門ガイド](../docs/01_beginner_primer.md)** と **[逆引き用語辞典](../docs/99_glossary.md)** を読むとスムーズです（経験者の方はスキップ可）。
+
 1. **[はじめに（Vol.1のゴールと Zabbix ➔ Mesa 連携フロー）](./00_intro/00_README.md)**
 2. **座学編（手を動かす前に Zabbix の構造と API 連携を理解しよう）**
    - [2-1. Zabbix Server / Web / Agent のアーキテクチャと監視データフロー](./01_lecture/01_zabbix_architecture.md)

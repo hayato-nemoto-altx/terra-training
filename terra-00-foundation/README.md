@@ -18,9 +18,11 @@
 
 ## はじめに読むドキュメント
 
-手を動かす前に、まず `docs/` 配下の2つのガイド（所要時間：約10分）に目を通してください。
+手を動かす前に、まず `docs/` 配下のガイドに目を通してください（IT・開発ツールが初めての方は **02** と **99** もあわせてどうぞ！）。
 
 1. **[00. 受講前キックオフガイド（始める前の5つの鉄則）](./docs/00_kickoff_guide.md)**
 2. **[01. モノレポでの学習の進め方（ディレクトリ移動・PRセルフレビュー運用）](./docs/01_monorepo_study_guide.md)**
+3. **[02. 【超入門】そもそも Git・Linux・Docker・SQL・Terraform って何？（概念マップ）](./docs/02_beginner_primer.md)** *(※経験者はスキップ可)*
+4. **[99. IT・インフラ・監視 逆引き用語辞典（VS Code内検索対応）](./docs/99_glossary.md)**
 
 準備ができたら、**`[vol1-git-linux-docker/README.md](./vol1-git-linux-docker/README.md)`** を開いて Vol.1 からスタートしましょう！

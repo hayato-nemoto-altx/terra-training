@@ -10,6 +10,8 @@ Web API（`Cheetah` や `Bison`）の監視と、データ基盤 **`Orca`（`orc
 
 ## 資料の目次
 
+> 🔰 **基礎用語から確認したい方へ**：先に **[データ基盤（DWH）・Airflow・Snowflake の超入門ガイド](../docs/01_beginner_primer.md)** と **[逆引き用語辞典](../docs/99_glossary.md)** を読むとスムーズです（経験者の方はスキップ可）。
+
 1. **[はじめに（Vol.1のゴールと Orca パイプライン構造）](./00_intro/00_README.md)**
 2. **座学編（手を動かす前にバッチ＆DWH監視の急所を押さえよう）**
    - [2-1. Airflow の DAG / Task 階層と失敗伝播（up_for_retry / upstream_failed / failed）](./01_lecture/01_airflow_dag_and_task_states.md)

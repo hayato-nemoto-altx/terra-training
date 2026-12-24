@@ -21,6 +21,10 @@
 
 ## はじめに読むドキュメント
 
-手を動かす前に、まず **`[docs/00_course_and_trial_guide.md](./docs/00_course_and_trial_guide.md)`** を開き、Snowflake のクレジット枯渇を防ぐウェアハウス設計の鉄則と無料トライアル開始手順を確認してください。
+手を動かす前に、まず以下のガイドを確認してください。
+
+1. **[00. Snowflake 30日間無料トライアル計画とオフライン模擬DWHエンジンの使い方](./docs/00_course_and_trial_guide.md)**
+2. **[01. 【超入門】そもそも データ基盤（DWH）・バッチ（Airflow）・Snowflake って何？（概念マップ）](./docs/01_beginner_primer.md)** *(※経験者はスキップ可)*
+3. **[99. IT・インフラ・監視 逆引き用語辞典（VS Code内検索対応）](./docs/99_glossary.md)**
 
 準備ができたら、**`[vol1-airflow-and-snowsql/README.md](./vol1-airflow-and-snowsql/README.md)`** から Vol.1 をスタートしましょう！

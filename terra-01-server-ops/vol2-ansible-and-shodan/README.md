@@ -14,6 +14,8 @@ Vol.1 では監視基盤 **Zabbix** を構築して `Mesa` 取込APIへアラー
 
 ## 資料の目次
 
+> 🔰 **基礎用語から確認したい方へ**：先に **[ポート番号・Zabbix・Ansible・Shodan の超入門ガイド](../docs/01_beginner_primer.md)** と **[逆引き用語辞典](../docs/99_glossary.md)** を読むとスムーズです（経験者の方はスキップ可）。
+
 1. **[はじめに（Vol.2のゴールとデプロイ＆外部露出監査の全体像）](./00_intro/00_README.md)**
 2. **座学編（手を動かす前に押さえる構成管理と攻撃対象領域監査の原則）**
    - [2-1. Ansible とは？エージェントレス構成管理と冪等性（Idempotency）の原則](./01_lecture/01_ansible_idempotency_and_inventory.md)

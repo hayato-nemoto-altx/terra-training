@@ -14,6 +14,8 @@ Vol.1 では Datadog の画面や API を使って Log Pipeline・Multi Alert・
 
 ## 資料の目次
 
+> 🔰 **基礎用語から確認したい方へ**：先に **[Datadog・ログ構造化・Webhook・ドリフト の超入門ガイド](../docs/01_beginner_primer.md)** と **[逆引き用語辞典](../docs/99_glossary.md)** を読むとスムーズです（経験者の方はスキップ可）。
+
 1. **[はじめに（Vol.2のゴールと Monitoring as Code 全体像）](./00_intro/00_README.md)**
 2. **座学編（手を動かす前に押さえる Datadog IaC チーム運用の急所）**
    - [2-1. Datadog Provider v4 の環境変数認証と default_tags 設計](./01_lecture/01_datadog_provider_v4_and_auth.md)
