@@ -1,0 +1,40 @@
+swagger: "2.0"
+info:
+  title: "${api_title}"
+  description: "Terra Public Cloud Alert Ingestion API Gateway (Canyon/Strata Edge)"
+  version: "1.0.0"
+schemes:
+  - "https"
+produces:
+  - "application/json"
+x-google-management:
+  metrics:
+    - name: "alert-ingest-requests"
+      displayName: "Alert Ingest Requests"
+      valueType: INT64
+      metricKind: DELTA
+  quota:
+    limits:
+      - name: "alert-ingest-limit"
+        metric: "alert-ingest-requests"
+        unit: "1/min/{project}"
+        values:
+          STANDARD: ${rate_limit_quota}
+paths:
+  /v1/alerts:
+    post:
+      summary: "Ingest cloud_public_api monitoring events"
+      operationId: "ingestPublicCloudAlert"
+      x-google-backend:
+        address: "${backend_func_uri}"
+        protocol: "h2"
+      x-google-quota:
+        metricCosts:
+          "alert-ingest-requests": 1
+      responses:
+        "202":
+          description: "Accepted and queued to Gale Pub/Sub"
+        "401":
+          description: "Invalid X-Terra-Signature"
+        "403":
+          description: "Rejected User-Agent"

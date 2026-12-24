@@ -1,0 +1,20 @@
+# ⚠️ 第2コマ改修用スターター：GKE Autopilot & セキュリティ規約違反が3箇所あります！
+#   1. DD_API_KEY が value: で平文直書きされている (secretKeyRef 必須)
+#   2. コンテナに resources (requests / limits) が定義されていない
+#   3. Terra 必須5共通ラベル (tenant, system, sys_code, env, managed_by) が揃っていない
+apiVersion: apps/v1
+kind: DaemonSet
+metadata:
+  name: datadog-agent
+spec:
+  template:
+    metadata:
+      labels:
+        app: datadog-agent
+    spec:
+      containers:
+        - name: agent
+          image: gcr.io/datadoghq/agent:7
+          env:
+            - name: DD_API_KEY
+              value: "1234567890abcdef1234567890abcdef"

@@ -1,1 +1,14 @@
-# SKELETON / TODO: Vol.3：GCPサーバー/サーバーレス構築 ＆ 次世代基盤 Strata 再現（全6コマ） 用 Terraform HCL プレースホルダー (versions.tf)
+terraform {
+  required_version = ">= 1.5.0"
+
+  required_providers {
+    google = {
+      source  = "hashicorp/google"
+      version = "~> 5.20"
+    }
+    google-beta = {
+      source  = "hashicorp/google-beta"
+      version = "~> 5.20"
+    }
+  }
+}
