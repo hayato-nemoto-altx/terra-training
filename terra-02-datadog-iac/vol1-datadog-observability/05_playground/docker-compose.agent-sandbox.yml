@@ -1,0 +1,16 @@
+services:
+  str-dev-gce01:
+    image: gcr.io/datadoghq/agent:7
+    container_name: str-dev-gce01
+    hostname: str-dev-gce01
+    environment:
+      - DD_API_KEY=${DD_API_KEY}
+      - DD_SITE=${DD_SITE:-ap1.datadoghq.com}
+      - DD_HOSTNAME=str-dev-gce01
+      - DD_LOGS_ENABLED=true
+      - DD_PROCESS_AGENT_ENABLED=true
+      - DD_TAGS=tenant:platform system:strata sys_code:str env:dev managed_by:datadog_agent
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - /proc/:/host/proc/:ro
+      - /sys/fs/cgroup/:/host/sys/fs/cgroup:ro

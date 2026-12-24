@@ -1,0 +1,14 @@
+{
+  "name": "Bison Error Monitor",
+  "type": "log alert",
+  "query": "logs(\"sys_code:bsn status:error\").index(\"*\").rollup(\"count\").last(\"5m\") >= 5",
+  "message": "Error occurred! @webhook-terra-canyon-prd",
+  "tags": [
+    "sys_code:bsn"
+  ],
+  "options": {
+    "thresholds": {
+      "critical": 5
+    }
+  }
+}

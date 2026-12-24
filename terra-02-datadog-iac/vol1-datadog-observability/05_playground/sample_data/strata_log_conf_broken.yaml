@@ -1,0 +1,4 @@
+# ⚠️ 第2コマ改修用スターター：service と source が欠落しています
+logs:
+  - type: file
+    path: "/var/log/terra/strata-worker.log"

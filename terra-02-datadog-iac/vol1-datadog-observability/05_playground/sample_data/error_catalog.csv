@@ -1,2 +1,8 @@
-code,team,hint
-ERR_SAMPLE,platform-ops,TODO_placeholder
+error_code,owner_team,runbook_id,customer_impact,auto_call
+OK_200,none,NONE,正常処理（影響なし）,false
+VALIDATION_400,terramart-app-dev,RB-APP-010,顧客入力不備（システム正常）,false
+PGW_RETRYING,terramart-payment-sre,RB-BSN-101,外部決済GW一時遅延（自動リトライ中）,false
+PGW_502_BAD_GATEWAY,terramart-payment-sre,RB-BSN-102,決済オーソリ失敗（クレジットカード決済不可）,true
+DB_POOL_EXHAUSTED,platform-ops,RB-CLD-201,DB接続プール枯渇による決済・注文停止,true
+DB_DEADLOCK,terramart-order-sre,RB-CHT-301,注文確定トランザクション競合失敗,true
+TLS_CERT_EXPIRED,platform-ops,RB-CNY-404,期限切れ証明書による特定号機通信失敗,true

@@ -1,0 +1,24 @@
+{
+  "id": 14928374,
+  "org_id": 991234,
+  "created": "2026-12-24T05:10:00Z",
+  "modified": "2026-12-24T06:22:11Z",
+  "overall_state": "Alert",
+  "creator": {
+    "name": "Dev Personal Account",
+    "handle": "dev.operator.personal@corp-internal.test",
+    "email": "dev.operator.personal@corp-internal.test"
+  },
+  "name": "Cheetah Order API Error Test",
+  "type": "log alert",
+  "query": "logs(\"sys_code:cht status:error\").index(\"*\").rollup(\"count\").last(\"5m\") >= 5",
+  "message": "Order error! Contact @dev.operator.personal@corp-internal.test immediately.",
+  "tags": [
+    "sys_code:cht"
+  ],
+  "options": {
+    "thresholds": {
+      "critical": 5
+    }
+  }
+}

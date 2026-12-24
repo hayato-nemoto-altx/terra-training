@@ -1,0 +1,11 @@
+{
+  "downtime_name": "Mute prod during maintenance",
+  "scope": [
+    "env:prd"
+  ],
+  "monitor_tags": ["*"],
+  "start": "2026-12-24T08:00:00Z",
+  "end": null,
+  "timezone": "Asia/Tokyo",
+  "message": "Muting prod"
+}

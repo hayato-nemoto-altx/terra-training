@@ -1,1 +1,6 @@
-# SKELETON / TODO: legacy_gateway_samples.txt
+2026-12-24T07:10:05Z [INFO] host=bsn-prd-api01 env=prd sys=bsn code=OK_200 latency=142ms msg="Payment authorized normally"
+2026-12-24T07:11:12Z [WARN] host=bsn-prd-api01 env=prd sys=bsn code=PGW_RETRYING latency=1850ms msg="Gateway slow response; retry scheduled"
+2026-12-24T07:12:19Z [ERROR] host=bsn-prd-api01 env=prd sys=bsn code=PGW_502_BAD_GATEWAY latency=4210ms msg="Upstream payment gateway returned 502"
+2026-12-24T07:13:02Z [ERROR] host=bsn-prd-api02 env=prd sys=bsn code=VALIDATION_400 latency=18ms msg="Invalid card expiration month from client"
+2026-12-24T07:13:44Z [CRITICAL] host=bsn-prd-api02 env=prd sys=bsn code=DB_POOL_EXHAUSTED latency=5003ms msg="Payment DB connection pool exhausted"
+2026-12-24T07:14:30Z [ERROR] host=bsn-stg-api01 env=stg sys=bsn code=PGW_502_BAD_GATEWAY latency=3990ms msg="Staging fault injection test"

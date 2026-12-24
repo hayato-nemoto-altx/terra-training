@@ -1,0 +1,7 @@
+# ⚠️ 第2コマ改修用スターター：実務で NG な4つの設定ミスがあります！
+api_key: "1234567890abcdef1234567890abcdef"
+site: "datadoghq.com"
+hostname: "ubuntu-test-vm"
+logs_enabled: false
+tags:
+  - "env:dev"
