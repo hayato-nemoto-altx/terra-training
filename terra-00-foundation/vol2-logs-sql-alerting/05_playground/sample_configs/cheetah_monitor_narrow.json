@@ -1,0 +1,10 @@
+{
+  "monitor_name": "[NARROW] Cheetah 在庫APIタイムアウト専用モニター",
+  "tenant": "terramart",
+  "sys_code": "cht",
+  "target_env": "prd",
+  "include_levels": ["ERROR"],
+  "require_final_attempt": true,
+  "include_error_codes": ["INVENTORY_API_TIMEOUT"],
+  "exclude_error_codes": []
+}

@@ -1,0 +1,6 @@
+{
+  "template_name": "Bad Alert Template",
+  "notify_target": "someone",
+  "title_template": "Alert! CPU Error",
+  "body_template": "Something went wrong. Check server."
+}

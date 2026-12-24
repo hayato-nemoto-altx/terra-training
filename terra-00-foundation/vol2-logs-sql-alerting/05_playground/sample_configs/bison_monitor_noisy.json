@@ -1,0 +1,10 @@
+{
+  "monitor_name": "[NOISY] Bison 全環境エラー・警告モニター",
+  "tenant": "terramart",
+  "sys_code": "bsn",
+  "target_env": "*",
+  "include_levels": ["WARN", "ERROR", "FATAL"],
+  "require_final_attempt": false,
+  "include_error_codes": [],
+  "exclude_error_codes": []
+}

@@ -1,0 +1,11 @@
+{
+  "rule_name": "[SPIKY] Beaver CPU 1分瞬間値モニター",
+  "tenant": "terramart",
+  "sys_code": "bvr",
+  "env": "prd",
+  "metric_name": "system.cpu.used_percent",
+  "window_minutes": 1,
+  "warning_threshold": 70.0,
+  "critical_threshold": 80.0,
+  "recovery_threshold": 80.0
+}
