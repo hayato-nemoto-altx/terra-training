@@ -1,2 +1,20 @@
--- SKELETON / TODO: Vol.1：Airflowバッチ監視 ＆ Snowflake最小権限・SnowSQL調査（全4コマ） 用 SQL プレースホルダー (01_setup_monitoring_role.sql)
-SELECT 1 AS todo_placeholder;
+-- ⚠️ 第2コマ改修用スターター：コスト炎上と重大な権限・認証リスクが4箇所含まれています！
+--   1. WAREHOUSE_SIZE = 'LARGE' かつ AUTO_SUSPEND = 600 (10分放置) でクレジットが激しく浪費される
+--   2. RESOURCE MONITOR（クレジット上限安全弁）が設定されていない
+--   3. GRANT ALL PRIVILEGES や DEFAULT_ROLE = ACCOUNTADMIN など過剰な権限が付与されている
+--   4. RSA_PUBLIC_KEY ではなく平文の PASSWORD がハードコードされている
+
+USE ROLE ACCOUNTADMIN;
+
+CREATE WAREHOUSE IF NOT EXISTS ORC_PRD_MON_WH
+  WITH
+    WAREHOUSE_SIZE = 'LARGE'
+    AUTO_SUSPEND = 600
+    AUTO_RESUME = TRUE;
+
+GRANT ALL PRIVILEGES ON DATABASE ORC_PRD_DWH TO ROLE ACCOUNTADMIN;
+
+CREATE USER IF NOT EXISTS ORCA_DATADOG_MON_USER
+  PASSWORD = 'InsecurePlaintextSnowflakePassword123!'
+  DEFAULT_ROLE = ACCOUNTADMIN
+  DEFAULT_WAREHOUSE = ORC_PRD_MON_WH;

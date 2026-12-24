@@ -1,0 +1,18 @@
+{
+  "monitor_name": "[NOISY] Orca Airflow 全タスク異常モニター",
+  "dag_id": "orca_daily_mart_etl",
+  "target_env": "*",
+  "alert_on_task_states": [
+    "up_for_retry",
+    "failed",
+    "upstream_failed"
+  ],
+  "ignore_task_states": [],
+  "enable_sla_and_scheduler_heartbeat_alert": false,
+  "max_scheduler_heartbeat_gap_seconds": 600,
+  "dag_sla_minutes": 180,
+  "notify_target": "#monitoring-default",
+  "tags": {
+    "sys_code": "orc"
+  }
+}
