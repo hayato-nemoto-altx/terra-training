@@ -1,0 +1,6 @@
+2026-12-24T06:00:05Z [INFO] [orc-prd-afw01] airflow-scheduler: Triggered DagRun orca_daily_mart_etl @ 2026-12-24T06:00:00Z
+2026-12-24T06:00:12Z [INFO] [orc-prd-afw01] airflow-worker: DagRun orca_daily_mart_etl @ 06:00 completed (state=success)
+2026-12-24T06:03:10Z [WARN] [orc-prd-afw01] kernel/fs: /var/log/airflow/scheduler usage reached 98% (verbose_dag_processor_debug.log = 39.2GB, logrotate=disabled)
+2026-12-24T06:04:51Z [FATAL] [orc-prd-afw01] airflow-scheduler: OSError: [Errno 28] ENOSPC: No space left on device while writing '/var/log/airflow/scheduler/2026-12-24/orca_daily_mart_etl.log'
+2026-12-24T06:04:52Z [ERROR] [orc-prd-afw01] systemd: airflow-scheduler.service main process exited, code=exited, status=1/FAILURE
+2026-12-24T07:00:00Z [WARN] [orc-prd-afw01] local-watchdog: No airflow-scheduler heartbeat detected for 3308 seconds; 07:00Z DagRun was NEVER scheduled!

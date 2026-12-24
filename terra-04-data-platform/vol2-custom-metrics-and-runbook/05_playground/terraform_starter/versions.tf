@@ -1,1 +1,10 @@
-# SKELETON / TODO: Vol.2：Datadogカスタムクエリ連携 ＆ 本番リリース手順書（全4コマ） 用 Terraform HCL プレースホルダー (versions.tf)
+terraform {
+  required_version = ">= 1.5.0"
+
+  required_providers {
+    datadog = {
+      source  = "DataDog/datadog"
+      version = "~> 4.10"
+    }
+  }
+}

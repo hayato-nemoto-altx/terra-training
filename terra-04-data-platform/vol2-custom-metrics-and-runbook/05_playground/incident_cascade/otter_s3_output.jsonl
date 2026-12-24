@@ -1,0 +1,3 @@
+{"timestamp": "2026-12-24T06:00:02Z", "sys_code": "otr", "host": "otr-prd-bat01", "level": "INFO", "msg": "Hourly clean parquet partition written to s3://tmr-prd-otter-clean/2026-12-24/06/"}
+{"timestamp": "2026-12-24T07:00:03Z", "sys_code": "otr", "host": "otr-prd-bat01", "level": "INFO", "msg": "Hourly clean parquet partition written to s3://tmr-prd-otter-clean/2026-12-24/07/ (0 errors)"}
+{"timestamp": "2026-12-24T07:15:02Z", "sys_code": "otr", "host": "otr-prd-bat01", "level": "INFO", "msg": "Incremental clean files ready in S3; waiting for downstream Airflow consumer"}

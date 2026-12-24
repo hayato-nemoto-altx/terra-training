@@ -1,2 +1,47 @@
-# SKELETON / TODO: Vol.2：Datadogカスタムクエリ連携 ＆ 本番リリース手順書（全4コマ） 用 YAML 設定プレースホルダー
-version: '3.8'
+# ⚠️ 第1コマ改修用スターター：本番投入するとコスト炎上＆メトリクス変換クラッシュを起こす4つの欠陥があります！
+#   1. password が平文直書きされ、しかも巨大な ANALYTICS_LARGE_WH が指定されている (SNOWFLAKE_JWT + ORC_PRD_MON_WH に変更)
+#   2. min_collection_interval: 15 (15秒おき) のため、60秒AUTO_SUSPENDのウェアハウスが24時間一度もスリープできない (900秒に変更)
+#   3. 高カーディナリティ列 order_id が type: tag になっておりカスタムメトリクス課金が爆発する
+#   4. SELECT の1列目(数値 COUNT)と2列目(文字列 source_sys_code)が columns の定義順と逆になっている
+
+init_config:
+
+instances:
+  - account: "${SNOWFLAKE_ACCOUNT}"
+    user: "ORCA_DATADOG_MON_USER"
+    password: "PlaintextBadSnowflakePassword!"
+    role: "ACCOUNTADMIN"
+    warehouse: "ANALYTICS_LARGE_WH"
+    database: "ORC_PRD_DWH"
+    schema: "MARTS"
+    min_collection_interval: 15
+    only_custom_queries: true
+    tags:
+      - "sys_code:orc"
+
+    custom_queries:
+      - metric_prefix: "terra.orca"
+        query: |
+          SELECT
+            order_id,
+            total_amount
+          FROM ORC_PRD_DWH.MARTS.FACT_ORDERS
+        columns:
+          - name: "order_id"
+            type: "tag"
+          - name: "orders.amount"
+            type: "gauge"
+
+      - metric_prefix: "terra.orca"
+        query: |
+          SELECT
+            COUNT(*) AS pending_rows,
+            source_sys_code
+          FROM ORC_PRD_DWH.STAGING.RAW_ORDER_INGEST_QUEUE
+          WHERE ingest_status = 'PENDING'
+          GROUP BY source_sys_code
+        columns:
+          - name: "source_sys_code"
+            type: "tag"
+          - name: "staging.pending_rows"
+            type: "gauge"
