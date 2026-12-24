@@ -1,0 +1,19 @@
+{
+  "template_name": "tmpl_linux_terra_base",
+  "visible_name": "Template Terra Linux Base (Noisy Starter)",
+  "items": [
+    {
+      "key": "system.cpu.util",
+      "interval": "1m",
+      "value_type": "numeric_float"
+    }
+  ],
+  "triggers": [
+    {
+      "name": "[High] Instant CPU spike on {HOST.HOST}",
+      "severity": "High",
+      "problem_expression": "last(/tmpl_linux_terra_base/system.cpu.util) >= 85",
+      "recovery_expression": ""
+    }
+  ]
+}

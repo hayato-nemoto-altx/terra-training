@@ -1,0 +1,84 @@
+services:
+  zabbix-mysql:
+    image: mysql:8.0
+    container_name: zbx-dev-mysql01
+    command:
+      - mysqld
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_bin
+    environment:
+      MYSQL_DATABASE: zabbix
+      MYSQL_USER: zabbix
+      MYSQL_PASSWORD: zbx_local_db_pwd
+      MYSQL_ROOT_PASSWORD: zbx_local_root_pwd
+    # セキュリティ原則: DBポート(3306)はホスト外へ公開しない
+
+  zabbix-server:
+    image: zabbix/zabbix-server-mysql:ubuntu-7.0-latest
+    container_name: zbx-dev-srv01
+    environment:
+      DB_SERVER_HOST: zabbix-mysql
+      MYSQL_DATABASE: zabbix
+      MYSQL_USER: zabbix
+      MYSQL_PASSWORD: zbx_local_db_pwd
+      ZABBIX_WEBHOOK_SECRET: ${ZABBIX_WEBHOOK_SECRET:-local-dev-zabbix-canyon-hmac-2026}
+      MESA_INGEST_URL: http://mock-mesa-receiver:8081/ingest
+    volumes:
+      - ./action_scripts:/usr/lib/zabbix/alertscripts:ro
+    ports:
+      - "127.0.0.1:10051:10051"
+    depends_on:
+      - zabbix-mysql
+      - mock-mesa-receiver
+
+  zabbix-web:
+    image: zabbix/zabbix-web-nginx-mysql:ubuntu-7.0-latest
+    container_name: zbx-dev-web01
+    environment:
+      ZBX_SERVER_HOST: zabbix-server
+      DB_SERVER_HOST: zabbix-mysql
+      MYSQL_DATABASE: zabbix
+      MYSQL_USER: zabbix
+      MYSQL_PASSWORD: zbx_local_db_pwd
+      PHP_TZ: Asia/Tokyo
+    ports:
+      - "127.0.0.1:18080:8080"
+    depends_on:
+      - zabbix-mysql
+      - zabbix-server
+
+  mock-mesa-receiver:
+    image: python:3.11-slim
+    container_name: mock-mesa-receiver
+    working_dir: /app
+    volumes:
+      - ./scripts:/app:ro
+    environment:
+      ZABBIX_WEBHOOK_SECRET: ${ZABBIX_WEBHOOK_SECRET:-local-dev-zabbix-canyon-hmac-2026}
+    command: ["python3", "mock_mesa_receiver.py", "--port", "8081"]
+    ports:
+      - "127.0.0.1:18081:8081"
+
+  msa-dev-eap01:
+    image: zabbix/zabbix-agent2:ubuntu-7.0-latest
+    container_name: msa-dev-eap01
+    hostname: msa-dev-eap01
+    environment:
+      ZBX_HOSTNAME: msa-dev-eap01
+      ZBX_SERVER_HOST: zabbix-server
+
+  msa-dev-eng01:
+    image: zabbix/zabbix-agent2:ubuntu-7.0-latest
+    container_name: msa-dev-eng01
+    hostname: msa-dev-eng01
+    environment:
+      ZBX_HOSTNAME: msa-dev-eng01
+      ZBX_SERVER_HOST: zabbix-server
+
+  cld-dev-db01:
+    image: zabbix/zabbix-agent2:ubuntu-7.0-latest
+    container_name: cld-dev-db01
+    hostname: cld-dev-db01
+    environment:
+      ZBX_HOSTNAME: cld-dev-db01
+      ZBX_SERVER_HOST: zabbix-server

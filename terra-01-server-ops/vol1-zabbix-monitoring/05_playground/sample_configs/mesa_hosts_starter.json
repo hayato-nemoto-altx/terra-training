@@ -1,0 +1,19 @@
+{
+  "host_group": "Terra/Platform/Mesa-Dev",
+  "hosts": [
+    {
+      "host": "msa-dev-eap01",
+      "visible_name": "[dev] Mesa 取込AP 01",
+      "agent_interface": {
+        "dns": "msa-dev-eap01",
+        "useip": false,
+        "port": 10051
+      },
+      "templates": [],
+      "items": ["agent.ping"],
+      "tags": {
+        "tenant": "platform"
+      }
+    }
+  ]
+}
