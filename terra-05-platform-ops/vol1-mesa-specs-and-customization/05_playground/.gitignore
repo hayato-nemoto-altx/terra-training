@@ -1,0 +1,3 @@
+# Course 5 / Vol.1 ローカル検証用署名シークレット（コピー後の .env は Git コミット厳禁）
+TERRA_INGEST_HMAC_SECRET="local-canyon-mesa-hmac-secret-2026"
+TWILIO_AUTH_TOKEN="local-raven-twilio-authtoken-2026"
