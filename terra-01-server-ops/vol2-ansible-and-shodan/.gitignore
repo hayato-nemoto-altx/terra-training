@@ -1,0 +1,28 @@
+# Secrets & Keys (NEVER commit!)
+.env
+.env.*
+!.env.example
+*.p8
+*.pem
+*.key
+*.pub
+*secret*.tfvars
+*vault_pass*
+
+# Ansible retry & temp runtime files
+*.retry
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.sqlite
+*.sqlite3
+*.lock
+*.pid
+tmp_out/
+**/tmp_out/
+**/logs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
