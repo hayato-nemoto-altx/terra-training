@@ -1,3 +1,16 @@
 {
-  "_skeleton_todo": true
+  "target_itsm": "backlog",
+  "endpoint_path": "/api/v2/issues",
+  "tenant": "sample_tenant",
+  "priority_name_map": {
+    "critical": "高",
+    "warning": "中",
+    "info": "低"
+  },
+  "issue_payload_template": {
+    "projectKey": "TODO_PROJECT_KEY",
+    "issueTypeName": "障害対応",
+    "summary": "[{{severity}}][{{env}}] {{sys_code}} ({{host}}) - {{title}}",
+    "description": "Incident: {{incident_id}}\nOccurred: {{occurred_at}}\nMessage: {{message}}"
+  }
 }

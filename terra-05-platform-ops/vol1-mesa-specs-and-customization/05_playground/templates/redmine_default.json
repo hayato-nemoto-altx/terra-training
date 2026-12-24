@@ -1,3 +1,17 @@
 {
-  "_skeleton_todo": true
+  "target_itsm": "redmine",
+  "endpoint_path": "/issues.json",
+  "tenant": "sample_tenant",
+  "priority_id_map": {
+    "critical": 5,
+    "warning": 3,
+    "info": 2
+  },
+  "issue_payload_template": {
+    "project_id": "TODO_PROJECT_ID",
+    "tracker_id": 1,
+    "subject": "[{{severity}}][{{env}}] {{host}}: {{title}}",
+    "description": "Incident: {{incident_id}}\nSystem: {{system}} ({{sys_code}})\nDetail: {{message}}",
+    "custom_fields": []
+  }
 }

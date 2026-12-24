@@ -1,2 +1,8 @@
-# SKELETON / TODO: Vol.1：Mesa 仕様深掘り・外部連携依頼作業・機能改修（全6コマ） 用 YAML 設定プレースホルダー
-version: '3.8'
+services:
+  mesa-dev-runner:
+    image: python:3.11-slim
+    container_name: msa-dev-runner01
+    working_dir: /workspace
+    volumes:
+      - ../:/workspace
+    command: ["python3", "05_playground/scripts/test_mesa_pipeline.py", "--mode", "explore"]
