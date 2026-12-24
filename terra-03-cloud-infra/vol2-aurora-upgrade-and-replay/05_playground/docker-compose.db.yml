@@ -1,2 +1,31 @@
-# SKELETON / TODO: Vol.2：Auroraバージョンアップ検証 ＆ メンテ再連携・機能改修（全6コマ） 用 YAML 設定プレースホルダー
-version: '3.8'
+services:
+  cld-dev-db01:
+    image: mysql:8.0
+    container_name: cld-dev-db01
+    command:
+      - mysqld
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_bin
+    environment:
+      MYSQL_DATABASE: core_db
+      MYSQL_USER: caldera_app
+      MYSQL_PASSWORD: cld_local_dev_pwd
+      MYSQL_ROOT_PASSWORD: cld_local_root_pwd
+    ports:
+      - "127.0.0.1:13306:3306"
+
+  cld-dev-db02:
+    image: mysql:8.0
+    container_name: cld-dev-db02
+    command:
+      - mysqld
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_bin
+      - --read-only=1
+    environment:
+      MYSQL_DATABASE: core_db
+      MYSQL_USER: caldera_app
+      MYSQL_PASSWORD: cld_local_dev_pwd
+      MYSQL_ROOT_PASSWORD: cld_local_root_pwd
+    ports:
+      - "127.0.0.1:13307:3306"

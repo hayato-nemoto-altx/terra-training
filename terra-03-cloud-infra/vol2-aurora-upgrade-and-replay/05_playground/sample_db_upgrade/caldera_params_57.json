@@ -1,0 +1,13 @@
+{
+  "parameter_group_name": "cld-prd-aurora-mysql57-pg",
+  "family": "aurora-mysql5.7",
+  "parameters": {
+    "character_set_server": "utf8",
+    "collation_server": "utf8_general_ci",
+    "query_cache_type": 1,
+    "query_cache_size": 67108864,
+    "tx_isolation": "REPEATABLE-READ",
+    "innodb_lock_wait_timeout": 15,
+    "max_connections": 1000
+  }
+}

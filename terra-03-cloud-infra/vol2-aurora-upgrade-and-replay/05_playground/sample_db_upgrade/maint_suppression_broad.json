@@ -1,0 +1,11 @@
+{
+  "window_name": "Mute everything during DB upgrade",
+  "suppress_scope_tags": [
+    "env:prd"
+  ],
+  "suppressed_alert_codes": ["*"],
+  "keep_tenant_alert_ingestion_active": false,
+  "enable_gale_s3_parking": false,
+  "start": "2026-12-25T02:00:00Z",
+  "end": null
+}

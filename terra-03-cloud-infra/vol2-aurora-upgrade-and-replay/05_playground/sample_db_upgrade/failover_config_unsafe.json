@@ -1,0 +1,12 @@
+{
+  "cluster_name": "cld-prd-aurora-cluster",
+  "writer_endpoint": "cld-prd-db01.xxxx.ap-northeast-1.rds.amazonaws.com",
+  "reader_endpoint": "cld-prd-cluster.cluster-ro-xxxx.ap-northeast-1.rds.amazonaws.com",
+  "target_connect_endpoint_type": "instance_direct_endpoint",
+  "dns_cache_ttl_seconds": 300,
+  "connect_timeout_seconds": 30,
+  "max_reconnect_retries": 0,
+  "retry_backoff_ms": 1000,
+  "enforce_read_only_on_demote": false,
+  "recycle_pool_on_readonly_error": false
+}

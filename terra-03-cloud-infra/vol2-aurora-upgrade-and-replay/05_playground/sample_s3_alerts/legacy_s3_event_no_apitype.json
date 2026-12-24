@@ -1,3 +1,15 @@
 {
-  "_skeleton_todo": true
+  "event_id": "dd-legacy-20261225-0091",
+  "occurred_at": "2026-12-25T02:14:30Z",
+  "tenant": "terramart",
+  "system": "bison",
+  "sys_code": "bsn",
+  "env": "prd",
+  "host": "bsn-prd-api01",
+  "severity": "critical",
+  "status": "trigger",
+  "monitor_id": 884120,
+  "dd_tags": "tenant:terramart,sys_code:bsn,env:prd",
+  "title": "[CRITICAL][prd] TerraMart Bison 決済オーソリ遅延 (DBメンテ中退避イベント)",
+  "message": "Parked during Caldera maintenance window before api_type schema v2 upgrade."
 }
