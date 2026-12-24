@@ -1,0 +1,8 @@
+From: appliance-monitor@veritasmedia.example.com
+To: gale-intake@terra-platform.example.com
+X-Terra-Tenant-Code: vrt
+Subject: [ALERT][CRITICAL] VeritasMedia CMS Storage Node RAID Degraded
+
+Host: vrt-prd-nas01
+Severity: CRITICAL
+Detail: RAID volume /dev/md0 reported disk fault in closed datacenter segment.

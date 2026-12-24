@@ -1,0 +1,12 @@
+{
+  "tenant": "atlascargo",
+  "tenant_code": "atc",
+  "system": "falcon",
+  "sys_code": "flc",
+  "env": "prd",
+  "host": "atc-prd-freezer-gw01",
+  "severity": "critical",
+  "status": "trigger",
+  "title": "[CRITICAL][prd] AtlasCargo 横浜冷凍倉庫 温度閾値超過 (-8.2C > -18.0C)",
+  "message": "Cold-chain IoT gateway detected sustained temperature anomaly in Bay-3."
+}

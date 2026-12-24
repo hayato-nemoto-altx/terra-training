@@ -1,2 +1,10 @@
-# SKELETON / TODO: Vol.1：AWS基盤構築 ＆ 遠隔監視パイプライン（全6コマ） 用 YAML 設定プレースホルダー
-version: '3.8'
+services:
+  localstack:
+    image: localstack/localstack:3.4
+    container_name: terra-localstack-aws
+    ports:
+      - "127.0.0.1:4566:4566"
+    environment:
+      - SERVICES=ec2,rds,s3,sqs,iam,lambda,sts
+      - DEFAULT_REGION=ap-northeast-1
+      - DEBUG=0

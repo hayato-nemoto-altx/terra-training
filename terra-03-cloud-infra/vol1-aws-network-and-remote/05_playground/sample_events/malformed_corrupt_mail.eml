@@ -1,0 +1,5 @@
+From: broken-gateway@unknown.example.com
+To: gale-intake@terra-platform.example.com
+Subject: CORRUPTED_GARBAGE_NO_VALID_HEADER
+
+@@@BINARY_CORRUPTION_UNPARSEABLE_PAYLOAD@@@
