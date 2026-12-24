@@ -1,0 +1,26 @@
+---
+# ⚠️ 第5コマ改修用スターター：管理ポート (22, 10050, 3306) を全世界 0.0.0.0/0 に開放している危険な設定です！
+- name: "INSECURE firewall rules exposing management ports to the internet"
+  hosts: all
+  become: true
+  tasks:
+    - name: Allow SSH from anywhere (DANGEROUS!)
+      community.general.ufw:
+        rule: allow
+        port: "22"
+        proto: tcp
+        src: "0.0.0.0/0"
+
+    - name: Allow Zabbix Agent from anywhere (DANGEROUS!)
+      community.general.ufw:
+        rule: allow
+        port: "10050"
+        proto: tcp
+        src: "0.0.0.0/0"
+
+    - name: Allow MySQL from anywhere (DANGEROUS!)
+      community.general.ufw:
+        rule: allow
+        port: "3306"
+        proto: tcp
+        src: "0.0.0.0/0"

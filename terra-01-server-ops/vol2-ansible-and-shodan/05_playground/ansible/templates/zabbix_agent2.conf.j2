@@ -1,0 +1,9 @@
+# Managed by Ansible (Terra Platform Ops)
+PidFile=/run/zabbix/zabbix_agent2.pid
+LogFile=/var/log/zabbix/zabbix_agent2.log
+# セキュリティ原則: 内部の Zabbix Server IP からのパッシブチェックのみ許可
+Server={{ zabbix_server_ip }}
+ServerActive={{ zabbix_server_ip }}
+ListenPort=10050
+Hostname={{ inventory_hostname }}
+HostMetadata=tenant={{ tenant }} system={{ system }} sys_code={{ sys_code }} env={{ env }}

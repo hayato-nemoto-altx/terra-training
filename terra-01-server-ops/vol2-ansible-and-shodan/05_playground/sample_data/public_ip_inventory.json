@@ -1,0 +1,39 @@
+{
+  "organization": "Terra Platform & MSP Operations",
+  "allowed_public_ports": [80, 443],
+  "forbidden_management_ports": [22, 2375, 3306, 5432, 6379, 10050, 10051, 27017],
+  "targets": [
+    {
+      "host": "cny-prd-apigw01",
+      "tenant": "platform",
+      "sys_code": "cny",
+      "env": "prd",
+      "public_ip": "203.0.113.10",
+      "role": "edge_api_gateway"
+    },
+    {
+      "host": "znt-prd-lb01",
+      "tenant": "platform",
+      "sys_code": "znt",
+      "env": "prd",
+      "public_ip": "203.0.113.25",
+      "role": "dashboard_load_balancer"
+    },
+    {
+      "host": "str-stg-gce01",
+      "tenant": "platform",
+      "sys_code": "str",
+      "env": "stg",
+      "public_ip": "198.51.100.42",
+      "role": "strata_gce_worker"
+    },
+    {
+      "host": "cld-stg-db01",
+      "tenant": "platform",
+      "sys_code": "cld",
+      "env": "stg",
+      "public_ip": "198.51.100.55",
+      "role": "caldera_staging_mysql"
+    }
+  ]
+}

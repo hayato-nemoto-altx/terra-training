@@ -1,0 +1,42 @@
+{
+  "203.0.113.10": {
+    "ip": "203.0.113.10",
+    "hostnames": ["apigw.canyon.example.com"],
+    "ports": [443],
+    "cpes": ["cpe:/a:nginx:nginx"],
+    "tags": ["cloud"],
+    "vulns": []
+  },
+  "203.0.113.25": {
+    "ip": "203.0.113.25",
+    "hostnames": ["status.zenith.example.com"],
+    "ports": [443],
+    "cpes": [],
+    "tags": ["cloud"],
+    "vulns": []
+  },
+  "198.51.100.42": {
+    "ip": "198.51.100.42",
+    "hostnames": ["str-stg-gce01.compute.example.com"],
+    "ports": [22, 443, 10050],
+    "cpes": ["cpe:/a:openbsd:openssh", "cpe:/a:zabbix:zabbix"],
+    "tags": ["cloud"],
+    "vulns": []
+  },
+  "198.51.100.55": {
+    "ip": "198.51.100.55",
+    "hostnames": ["cld-stg-db01.db.example.com"],
+    "ports": [3306],
+    "cpes": ["cpe:/a:oracle:mysql:8.0"],
+    "tags": ["database"],
+    "vulns": ["CVE-2024-20994"]
+  },
+  "198.51.100.80": {
+    "ip": "198.51.100.80",
+    "hostnames": ["flc-prd-gce01.meridian.example.com"],
+    "ports": [22, 443, 10050],
+    "cpes": ["cpe:/a:openbsd:openssh"],
+    "tags": ["unhardened-initial-vm"],
+    "vulns": []
+  }
+}

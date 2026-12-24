@@ -1,0 +1,11 @@
+---
+# ⚠️ 第2コマ改修用スターター：shell モジュールを乱用しており冪等性がありません！
+- name: "Broken non-idempotent setup using raw shell commands"
+  hosts: all
+  become: true
+  tasks:
+    - name: Install packages via raw shell
+      ansible.builtin.shell: "apt-get update && apt-get install -y curl jq"
+
+    - name: Append cron job via echo >> (duplicates line on every run!)
+      ansible.builtin.shell: 'echo "* * * * * root /opt/terra/bin/robin_sync.sh" >> /etc/crontab'

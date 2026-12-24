@@ -1,0 +1,32 @@
+services:
+  ansible-control:
+    image: python:3.11-slim
+    container_name: terra-ansible-ctrl01
+    working_dir: /workspace
+    volumes:
+      - ../:/workspace
+    command: ["sleep", "infinity"]
+
+  msa-dev-eap01:
+    image: ubuntu:22.04
+    container_name: msa-dev-eap01
+    hostname: msa-dev-eap01
+    command: ["sleep", "infinity"]
+
+  msa-dev-web01:
+    image: ubuntu:22.04
+    container_name: msa-dev-web01
+    hostname: msa-dev-web01
+    command: ["sleep", "infinity"]
+
+  cld-dev-db01:
+    image: ubuntu:22.04
+    container_name: cld-dev-db01
+    hostname: cld-dev-db01
+    command: ["sleep", "infinity"]
+
+  str-dev-gce01:
+    image: ubuntu:22.04
+    container_name: str-dev-gce01
+    hostname: str-dev-gce01
+    command: ["sleep", "infinity"]

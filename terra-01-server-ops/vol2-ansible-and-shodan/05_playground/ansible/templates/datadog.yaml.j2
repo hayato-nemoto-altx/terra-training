@@ -1,0 +1,15 @@
+# Managed by Ansible (Terra Platform Ops - GCE/EC2 Sandbox & Prod Monitoring)
+dd_url: "https://api.{{ dd_site }}"
+site: "{{ dd_site }}"
+api_key: "{{ dd_api_key }}"
+hostname: "{{ inventory_hostname }}"
+logs_enabled: true
+process_config:
+  process_collection:
+    enabled: true
+tags:
+  - "tenant:{{ tenant }}"
+  - "system:{{ system }}"
+  - "sys_code:{{ sys_code }}"
+  - "env:{{ env }}"
+  - "managed_by:ansible"
