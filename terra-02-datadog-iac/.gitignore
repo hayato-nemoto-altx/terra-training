@@ -1,0 +1,33 @@
+# Secrets & API Keys (NEVER commit!)
+.env
+.env.*
+!.env.example
+*.p8
+*.pem
+*.key
+*.pub
+*secret*.tfvars
+
+# Terraform (used in Vol.2)
+**/.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Runtime, Logs & Temp Outputs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.sqlite
+*.sqlite3
+*.lock
+*.pid
+tmp_out/
+**/tmp_out/
+**/logs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
