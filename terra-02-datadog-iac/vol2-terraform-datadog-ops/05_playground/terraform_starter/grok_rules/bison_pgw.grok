@@ -1,0 +1,1 @@
+bison_pgw_rule %{date("yyyy-MM-dd'T'HH:mm:ss'Z'"):log_timestamp} \[%{word:log_level}\] host=%{notSpace:host} env=%{word:env} sys=%{word:sys_code} code=%{notSpace:error_code} latency=%{integer:latency_ms}ms msg="%{data:detail_msg}"

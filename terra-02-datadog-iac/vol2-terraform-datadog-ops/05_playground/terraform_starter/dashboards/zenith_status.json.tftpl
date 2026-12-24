@@ -1,0 +1,58 @@
+{
+  "title": "[Zenith Portal] Terra Tenant Integrated Status Dashboard (${default_env})",
+  "description": "Managed by Terraform: Zenith (znt) ポータル埋め込み用 統合ステータス画面",
+  "layout_type": "ordered",
+  "template_variables": [
+    {
+      "name": "tenant",
+      "prefix": "tenant",
+      "available_values": ["terramart", "terrapay", "atlascargo", "meridiantravel"],
+      "default": "terramart"
+    },
+    {
+      "name": "env",
+      "prefix": "env",
+      "available_values": ["prd", "stg", "dev"],
+      "default": "${default_env}"
+    }
+  ],
+  "widgets": [
+    {
+      "definition": {
+        "title": "Mesa 未処理イベント滞留数 ＆ Robin イベント重ね合わせ",
+        "type": "timeseries",
+        "requests": [
+          {
+            "q": "avg:terra.mesa.unprocessed_events{$tenant,$env} by {sys_code}",
+            "display_type": "line"
+          }
+        ],
+        "events": [
+          {
+            "q": "tags:sys_code:rbn,$tenant,$env"
+          }
+        ]
+      }
+    },
+    {
+      "definition": {
+        "title": "Robin 定期連携レイテンシ (ms)",
+        "type": "query_value",
+        "requests": [
+          {
+            "q": "avg:terra.robin.sync_latency_ms{$tenant,$env}",
+            "aggregator": "last"
+          }
+        ]
+      }
+    },
+    {
+      "definition": {
+        "title": "Robin 定期ステータス連携イベントストリーム",
+        "type": "event_stream",
+        "query": "tags:sys_code:rbn,$tenant,$env",
+        "event_size": "s"
+      }
+    }
+  ]
+}

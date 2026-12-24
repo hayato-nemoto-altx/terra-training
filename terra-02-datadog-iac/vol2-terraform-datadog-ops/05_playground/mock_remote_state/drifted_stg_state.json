@@ -1,0 +1,27 @@
+{
+  "env": "stg",
+  "resources": {
+    "datadog_monitor.cheetah_order_error": {
+      "name": "[TerraMart][stg][cht] Cheetah 注文受付API確定障害 ({{host.name}} / {{error_code.name}})",
+      "env": "stg",
+      "sys_code": "cht",
+      "warning": 3,
+      "critical": 12,
+      "has_canyon_webhook": false
+    },
+    "datadog_logs_custom_pipeline.bison_legacy_pgw": {
+      "name": "[TerraMart][stg][bsn] Bison Legacy Gateway Log Pipeline",
+      "filter_query": "source:legacy-pgw env:stg",
+      "grok_via_file": true
+    },
+    "datadog_webhook.terra_canyon": {
+      "name": "terra-canyon-stg",
+      "url": "https://cny-stg-apigw01.example.com/ingest",
+      "api_type": "datadog_webhook"
+    },
+    "datadog_dashboard_json.zenith_portal_status": {
+      "title": "[Zenith Portal] Terra Tenant Integrated Status Dashboard (stg)",
+      "default_env": "stg"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "env": "prd",
+  "resources": {
+    "datadog_monitor.cheetah_order_error": {
+      "name": "[TerraMart][prd][cht] Cheetah 注文受付API確定障害 ({{host.name}} / {{error_code.name}})",
+      "env": "prd",
+      "sys_code": "cht",
+      "warning": 2,
+      "critical": 50,
+      "has_canyon_webhook": true
+    },
+    "datadog_logs_custom_pipeline.bison_legacy_pgw": {
+      "name": "[TerraMart][prd][bsn] Bison Legacy Gateway Log Pipeline",
+      "filter_query": "source:legacy-pgw env:prd",
+      "grok_via_file": true
+    },
+    "datadog_webhook.terra_canyon": {
+      "name": "terra-canyon-prd",
+      "url": "https://gui-manual-test-hook.example.com/debug",
+      "api_type": "datadog_webhook"
+    },
+    "datadog_dashboard_json.zenith_portal_status": {
+      "title": "[Zenith Portal] Terra Tenant Integrated Status Dashboard (prd)",
+      "default_env": "prd"
+    },
+    "datadog_monitor.beaver_metrics[\"cpu_high\"]": {
+      "name": "[TerraMart][prd][bvr] Beaver CPU高負荷継続 ({{host.name}})",
+      "env": "prd",
+      "sys_code": "bvr",
+      "warning": 75,
+      "critical": 90
+    },
+    "datadog_monitor.beaver_metrics[\"mem_usable_low\"]": {
+      "name": "[TerraMart][prd][bvr] Beaver メモリ使用率逼迫 ({{host.name}})",
+      "env": "prd",
+      "sys_code": "bvr",
+      "warning": 80,
+      "critical": 92
+    },
+    "datadog_monitor.beaver_metrics[\"queue_backlog\"]": {
+      "name": "[TerraMart][prd][bvr] Beaver 在庫引当キュー滞留 ({{host.name}})",
+      "env": "prd",
+      "sys_code": "bvr",
+      "warning": 100,
+      "critical": 300
+    }
+  }
+}
