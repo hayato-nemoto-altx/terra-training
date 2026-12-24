@@ -1,0 +1,42 @@
+# Secrets, RSA Private Keys & SnowSQL Configs (NEVER commit!)
+.env
+.env.*
+!.env.example
+.keys/
+**/.keys/
+*.p8
+*.pem
+*.key
+*.pub
+snowsql_config
+**/snowsql_config
+.snowsql/
+*secret*.tfvars
+
+# Terraform State & Provider Binaries (CRITICAL: never commit!)
+**/.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Runtime, Logs & Local SQLite
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.sqlite
+*.sqlite3
+*.lock
+*.pid
+tmp_out/
+**/tmp_out/
+**/logs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
